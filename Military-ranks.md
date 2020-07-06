@@ -1,0 +1,38 @@
+Сводная таблица воинских званий (обычных пехотных подразделений) для наглядного сравнения. 
+* Самый левый столбик - авторское видение классификации.
+* Пустая ячейка означает отсутствие аналогичного звания
+* Звание взято в скобки = находится под вопросом
+
+|  | РККА | British | US Army | Wehrmacht | Italian | IJA |
+|-|-|-|-|-|-|-|
+| SLD-1 | Красноармеец | Private | Private | Schutze  | Soldato | Nitōhei |
+| SLD-2 |  |  | Private First Class. | Oberschutze |  | Ittōhei |
+| SLD-3 | Ефрейтор | Lance Corporal | Corporal | Gefreiter  | Caporale | Jōtōhei |
+| SLD-4 |  |  |  | Obergefreiter  |  | Heichō |
+| SLD-5 |  |  |  | Stabsgefreiter  |  |  |
+| JNCO-1 | Младший сержант | Corporal | Sergeant | Unteroffizier | Caporal Maggiore | Gochō |
+| JNCO-2 | Сержант | Sergeant | Staff Sergeant | Unterfeldwebel | Sergente | Gunsō |
+| SNCO-1 | Старший сержант | Colour Sergeant | Technical Sergeant | Feldwebel | Sergente Maggiore | Sōchō |
+| SNCO-2 | Старшина | Warrant officer class II | First Sergeant | Oberfeldwebel | Maresciallo Ordinario | Jun-i |
+| SNCO-3 | Младший лейтенант | Warrant officer class I | Master Sergeant | Stabsfeldwebel | Maresciallo Maggiore |  |
+| JOF-1 | Лейтенант | Second Lieutenant | Second Lieutenant | Leutnant  | (Sotto) Tenente | Shōi |
+| JOF-2 | Старший лейтенант | Lieutenant | First Lieutenant | Oberleutnant | Primo Tenente | Chūi |
+| JOF-3 | Капитан | Captain | Captain | Hauptmann | (Primo) Capitano | Tai-i  |
+| SOF-1 | Майор | Major | Major | Major  | Maggiore | Shōsa |
+| SOF-2 | Подполковник | Lieutenant Colonel | Lieutenant Colonel | Oberstleutnant | Tenente Colonnello | Chūsa |
+| SOF-3 | Полковник | Colonel | Colonel | Oberst | Colonnello | Taisa |
+| GEN-1 | Генерал-майор | Brigadier | Brigadier General | Generalmajor | Generale di Brigata | Shōshō |
+
+См. также:
+* здесь будет ссылка на все советские звания с аббревиатурами и по родам войск
+* здесь будет ссылка на все британские звания с аббревиатурами и по родам войск
+* здесь будет ссылка на все американские звания с аббревиатурами и по родам войск
+* здесь будет ссылка на все немецкие звания с аббревиатурами и по родам войск
+* здесь будет ссылка на все итальянские звания с аббревиатурами и по родам войск
+* здесь будет ссылка на все японские звания с аббревиатурами (?) и по родам войск (?)
+
+***
+ToDo:
+* упомянуть знаки различия
+* создать соответствующие страницы
+* расставить ссылки
