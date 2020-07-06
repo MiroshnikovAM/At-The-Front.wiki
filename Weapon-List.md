@@ -33,6 +33,9 @@
 | AT-Launcher | II | M1 Bazooka | Panzerfaust |
 |  | III | Super Bazooka | Panzerschreck |
 
+См. также:
+* [дальность](https://github.com/MiroshnikovAM/At-The-Front/wiki/Weapon-Range) пехотного вооружения
+
 ***
 
 ToDo:
