@@ -52,6 +52,24 @@
 
 * Итальянские войска очень грозные и про их военную историю посему осталось мало документов, в т.ч. на английском. Аббревиатуры пришлось выдумывать мне.
 
+### Структура подразделений черных рубашек
+
+Legione (legion) = regiment, each legion was a militia unit consisting of a small active cadre and a large reserve of civilian volunteers.
+Coorte (cohort) = battalion
+Centuria (centuria) = company
+Manipolo (maniple) = platoon
+Squadra (squad) = squad
+These units were also organized on the triangular principle as follows:
+
+3 squadre = 1 manipolo (maniple)
+3 manipoli = 1 centuria (centuria)
+3 centuriae = 1 coorte (cohort)
+3 coorti = 1 legione (legion)
+
 ##### См. также
 
 * Общая сводная таблица воинских званий всех фракций
+
+##### ToDo
+
+* Что касается подразделений - убрать в соответсвующую статью.
