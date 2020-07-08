@@ -68,7 +68,7 @@ These units were also organized on the triangular principle as follows:
 
 ##### См. также
 
-* Общая сводная таблица воинских званий всех фракций
+* [общая таблица](https://github.com/MiroshnikovAM/At-The-Front/wiki/Military-ranks) воинских званий всех фракций
 
 ##### ToDo
 
