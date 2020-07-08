@@ -9,11 +9,11 @@
 | SLD-2 |  |  | Private First Class. | Oberschutze |  | Ittōhei |
 | SLD-3 | Ефрейтор | Lance Corporal | Corporal | Gefreiter  | Caporale | Jōtōhei |
 | SLD-4 |  |  |  | Obergefreiter  |  |  |
-| SLD-5 |  |  |  | Stabsgefreiter  |  |  |
-| JNCO-1 | Младший сержант | Corporal | Sergeant | Unteroffizier | Caporal Maggiore | Heichō |
-| JNCO-2 | Сержант | Sergeant | Staff Sergeant | Unterfeldwebel | Sergente | Gochō |
-| SNCO-1 | Старший сержант | Colour Sergeant | Technical Sergeant | Feldwebel | Sergente Maggiore | Gunsō |
-| SNCO-2 | Старшина | Warrant officer class II | First Sergeant | Oberfeldwebel | Maresciallo Ordinario | Sōchō |
+| SLD-5 |  |  |  | Stabsgefreiter  | Caporal Maggiore |  |
+| JNCO-1 | Младший сержант | Corporal | Sergeant | Unteroffizier | Sergente | Heichō |
+| JNCO-2 | Сержант | Sergeant | Staff Sergeant | Unterfeldwebel | Sergente Maggiore | Gochō |
+| SNCO-1 | Старший сержант | Colour Sergeant | Technical Sergeant | Feldwebel | Maresciallo Ordinario | Gunsō |
+| SNCO-2 | Старшина | Warrant officer class II | First Sergeant | Oberfeldwebel | Maresciallo Capo | Sōchō |
 | SNCO-3 | Младший лейтенант | Warrant officer class I | Master Sergeant | Stabsfeldwebel | Maresciallo Maggiore | Jun-i |
 | JOF-1 | Лейтенант | Second Lieutenant | Second Lieutenant | Leutnant  | (Sotto) Tenente | Shōi |
 | JOF-2 | Старший лейтенант | Lieutenant | First Lieutenant | Oberleutnant | Primo Tenente | Chūi |
