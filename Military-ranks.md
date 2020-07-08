@@ -28,11 +28,11 @@
 * [ссылка](https://github.com/MiroshnikovAM/At-The-Front/wiki/British-Ranks) на все британские звания с аббревиатурами и по родам войск
 * [ссылка](https://github.com/MiroshnikovAM/At-The-Front/wiki/American-Ranks) на все американские звания с аббревиатурами и по родам войск
 * [ссылка](https://github.com/MiroshnikovAM/At-The-Front/wiki/German-Ranks) на все немецкие звания с аббревиатурами и по родам войск
-* здесь будет ссылка на все итальянские звания с аббревиатурами и по родам войск
+* [ссылка](https://github.com/MiroshnikovAM/At-The-Front/wiki/Italian-Ranks) на все итальянские звания с аббревиатурами и по родам войск
 * [ссылка](https://github.com/MiroshnikovAM/At-The-Front/wiki/Japan-Ranks) на все японские звания
 
 ***
 ToDo:
-* упомянуть знаки различия
-* создать соответствующие страницы
-* расставить ссылки
+* [ ] упомянуть знаки различия
+* [ ] создать соответствующие страницы
+* [x] расставить ссылки
